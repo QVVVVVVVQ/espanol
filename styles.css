@@ -457,3 +457,34 @@ body.verb-conj-3 .grammar-match .verb-ending{color:var(--verb-conj-color)!import
   .where-russian-voice{align-items:stretch;flex-direction:column;gap:5px}
   .where-russian-voice select{width:100%;min-width:0;max-width:none}
 }
+
+
+/* v40: Autorretrato — listening by sentence */
+.portrait-icon{background:linear-gradient(145deg,#f3ebff,#e6defb)}
+.topic-card .portrait-icon{font-size:35px}
+.portrait-overview{max-width:1000px;margin:12px auto 0}
+.portrait-intro{background:linear-gradient(130deg,#fff,#fbf8ff);border:1px solid var(--line);border-radius:24px;padding:21px 24px;margin-bottom:12px}
+.portrait-intro h2{font-size:clamp(27px,4vw,36px);margin:7px 0 6px;letter-spacing:-.03em}
+.portrait-intro p{line-height:1.55;color:var(--muted);max-width:760px;margin:0 0 15px}
+.portrait-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.portrait-stop{min-height:50px;border:1px solid #d9cfe9;border-radius:16px;background:#fff;color:#5a487b;font:inherit;font-weight:850;padding:12px 16px;cursor:pointer}
+.portrait-stop:disabled{opacity:.42;cursor:default}
+.portrait-status{margin-top:12px;min-height:18px;color:#736488;font-weight:750;font-size:12px}
+.portrait-list{display:grid;gap:7px}
+.portrait-section-name{margin:18px 0 3px;padding:8px 11px;border-left:4px solid #9574c8;border-radius:10px;background:#f3eefb;color:#61498d;font-weight:900;font-size:14px}
+.portrait-row{display:flex;align-items:stretch;gap:8px;padding:6px;border:1px solid var(--line);border-radius:17px;background:#fff;transition:background .15s,box-shadow .15s,border-color .15s}
+.portrait-row:hover{border-color:#d6c6ec}
+.portrait-row.is-playing{background:#eee5ff;border-color:#9673c8;box-shadow:0 0 0 3px rgba(150,115,200,.14)}
+.portrait-sentence{min-width:0;flex:1;display:grid;grid-template-columns:32px minmax(0,1fr) 25px;align-items:center;gap:12px;border:0;background:transparent;padding:9px 10px 9px 6px;text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.portrait-number{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#f4effa;color:#866ab0;font-weight:900;font-size:11px}
+.portrait-copy{min-width:0}.portrait-copy strong{display:block;font-size:16px;line-height:1.4;overflow-wrap:anywhere}.portrait-copy small{display:block;color:var(--muted);font-size:12px;line-height:1.45;margin-top:3px;overflow-wrap:anywhere}
+.portrait-speaker{font-size:16px;opacity:.75}
+.portrait-from{flex:0 0 auto;align-self:stretch;border:1px solid #e1d8ed;background:#faf7ff;border-radius:12px;color:#6b5396;padding:8px 12px;font-size:12px;font-weight:850;cursor:pointer}
+.portrait-sentence:focus-visible,.portrait-from:focus-visible,.portrait-stop:focus-visible{outline:3px solid #bba8da;outline-offset:2px}
+.portrait-transcription-note{margin-top:17px;padding:13px 15px;border:1px solid #e5dfed;background:#fbf9fd;border-radius:15px;color:#6e647d;font-size:12px;line-height:1.5}
+@media(max-width:640px){
+  .portrait-intro{padding:17px}.portrait-controls{display:grid;grid-template-columns:1fr 1fr}.portrait-controls button{min-width:0;padding:11px;font-size:12px;justify-content:center}
+  .portrait-row{gap:4px;padding:5px}.portrait-sentence{grid-template-columns:24px minmax(0,1fr);gap:7px;padding:7px 4px}.portrait-number{width:24px;height:24px}.portrait-speaker{display:none}
+  .portrait-copy strong{font-size:14px}.portrait-copy small{font-size:11px}.portrait-from{font-size:11px;padding:6px}.portrait-from span{display:none}
+  .portrait-section-name{font-size:12px}
+}

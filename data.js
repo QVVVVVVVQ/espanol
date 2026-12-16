@@ -335,6 +335,31 @@ window.TRAINER_TOPICS = {
       {es:'un caracol',ru:'улитка',symbol:'🐌'}
     ]
   },
+  autoportrait:{
+    id:'autoportrait', title:'Автопортрет', esTitle:'El autorretrato', icon:'🪞', description:'20 предложений: о себе, школе, увлечениях и подруге', accent:'#8e70c1', kind:'story',
+    words:[
+      {es:"Me llamo Vika.",ru:"Меня зовут Вика.",symbol:"🗣️",section:"school"},
+      {es:"Soy alumna del quinto grado.",ru:"Я ученица пятого класса.",symbol:"🗣️",section:"school"},
+      {es:"Tengo 11 años.",ru:"Мне 11 лет.",symbol:"🗣️",section:"school"},
+      {es:"Cada día voy al colegio.",ru:"Каждый день я хожу в школу.",symbol:"🗣️",section:"school"},
+      {es:"En el colegio tengo seis o ocho clases.",ru:"В школе у меня шесть или восемь уроков.",symbol:"🗣️",section:"school"},
+      {es:"En el colegio aprendo muchas cosas interesantes.",ru:"В школе я узнаю много интересного.",symbol:"🗣️",section:"school"},
+      {es:"Aprendo muchas asignaturas: ruso, español, matemáticas, inglés, música y historia.",ru:"Я изучаю много предметов: русский, испанский, математику, английский, музыку и историю.",symbol:"🗣️",section:"school"},
+      {es:"Soy de estatura alta.",ru:"Я высокого роста.",symbol:"🗣️",section:"about"},
+      {es:"Mis ojos son verdes.",ru:"У меня зелёные глаза.",symbol:"🗣️",section:"about"},
+      {es:"Mi nariz es recta.",ru:"У меня прямой нос.",symbol:"🗣️",section:"about"},
+      {es:"Mi pelo es castaño.",ru:"У меня каштановые волосы.",symbol:"🗣️",section:"about"},
+      {es:"Soy alegre, bondadosa, atenta, un poco distraída, comunicativa, enérgica, generosa.",ru:"Я весёлая, добрая, внимательная, немного рассеянная, общительная, энергичная, щедрая.",symbol:"🗣️",section:"about"},
+      {es:"Me gustan las flores y los animales.",ru:"Мне нравятся цветы и животные.",symbol:"🗣️",section:"about"},
+      {es:"Además me gusta mucho dibujar, jugar al ajedrez, cantar y dormir.",ru:"Кроме того, я очень люблю рисовать, играть в шахматы, петь и спать.",symbol:"🗣️",section:"about"},
+      {es:"Tengo una amiga.",ru:"У меня есть подруга.",symbol:"🗣️",section:"friend"},
+      {es:"Se llama Masha.",ru:"Её зовут Маша.",symbol:"🗣️",section:"friend"},
+      {es:"Estudiamos juntas.",ru:"Мы учимся вместе.",symbol:"🗣️",section:"friend"},
+      {es:"Tiene 11 años.",ru:"Ей 11 лет.",symbol:"🗣️",section:"friend"},
+      {es:"Es simpática y seria.",ru:"Она симпатичная и серьёзная.",symbol:"🗣️",section:"friend"},
+      {es:"Nos gusta jugar y sentarnos juntas.",ru:"Нам нравится играть и сидеть вместе.",symbol:"🗣️",section:"friend"}
+    ]
+  },
   my_home:{
     id:'my_home', title:'Мой дом', esTitle:'Mi casa', icon:'🏠', description:'81 карточка · слова учебника, рассказ «Mi casa» и предметы дома', accent:'#d9794f',
     words:[
